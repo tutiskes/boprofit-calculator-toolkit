@@ -1,0 +1,4 @@
+Scenario,Price per order,Variable cost per order,Monthly fixed costs,Contribution per order,Orders needed
+Base,30,18,1200,=B2-C2,"=IF(E2>0,ROUNDUP(D2/E2,0),""No positive contribution"")"
+Higher variable cost,30,20,1200,=B3-C3,"=IF(E3>0,ROUNDUP(D3/E3,0),""No positive contribution"")"
+Higher selling price,33,18,1200,=B4-C4,"=IF(E4>0,ROUNDUP(D4/E4,0),""No positive contribution"")"
